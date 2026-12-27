@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>콘웨이의 생명 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gridCanvas" role="img" aria-label="콘웨이의 생명 게임 격자"></canvas>
+
+  <div class="controls">
+    <button id="toggleBtn" class="control-btn" type="button" aria-label="재생" aria-pressed="false">
+      <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 5.5v13l10.5-6.5L8 5.5z" fill="currentColor"></path>
+      </svg>
+      <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"></rect>
+        <rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"></rect>
+      </svg>
+    </button>
+
+    <button id="stepBtn" class="control-btn" type="button" aria-label="다음 세대">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5.5 5.5v13l9.5-6.5L5.5 5.5z" fill="currentColor"></path>
+        <rect x="16.5" y="5.5" width="2.5" height="13" rx="0.8" fill="currentColor"></rect>
+      </svg>
+    </button>
+
+    <button id="clearBtn" class="control-btn" type="button" aria-label="지우기">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 7h16"></path>
+        <path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
+        <path d="M6.5 7l1 12a1 1 0 0 0 1 .9h7a1 1 0 0 0 1-.9l1-12"></path>
+      </svg>
+    </button>
+
+    <span class="control-divider" aria-hidden="true"></span>
+
+    <button id="speedBtn" class="control-btn speed-btn" type="button" aria-label="배속 1배">1×</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
